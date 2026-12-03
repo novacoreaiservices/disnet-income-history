@@ -1,6 +1,6 @@
 # disNet / Dispersed RENDER income history
 
-Hourly log of Novacore's three disNet (Dispersed) nodes' RENDER earnings on
+Hourly log of Novacore's four disNet (Dispersed) nodes' RENDER earnings on
 the Render Network — the disNet mirror of
 [sogni-income-history](https://github.com/novacoreaiservices/sogni-income-history).
 
@@ -11,6 +11,7 @@ the Render Network — the disNet mirror of
 | ghelmen-sakpel | novacore-x570 (NFT #463) | RTX 5090 |
 | hedmehg-megsegh | novacore-x870 (NFT #462) | RTX 5090 |
 | drewwegh-domster | adam5070 (NFT #478) | RTX 5070 Ti |
+| hekmyewh-deltek | novacore-3090-2 (NFT #467) | RTX 3090 |
 
 ## Files
 
