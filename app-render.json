@@ -2,45 +2,45 @@
  "epoch": 69,
  "epoch_start_utc": "2026-12-06T00:00:00Z",
  "epoch_end_utc": "2026-12-13T00:00:00Z",
- "read_at_utc": "2026-12-07T17:54:00Z",
- "sampled_utc": "2026-12-07T17:58:00Z",
+ "read_at_utc": "2026-12-07T18:54:00Z",
+ "sampled_utc": "2026-12-07T18:58:00Z",
  "render_price_cad": 1.52,
  "live": true,
  "nodes": {
   "hedmehg_megsegh": {
    "console_execution_render": 0.9012,
    "accurate_execution_render": 4.0779,
-   "availability_est_render": 1.4988,
-   "epoch_total_render": 5.5767,
-   "epoch_total_cad": 8.48
+   "availability_est_render": 1.5345,
+   "epoch_total_render": 5.6125,
+   "epoch_total_cad": 8.53
   },
   "ghelmen_sakpel": {
-   "console_execution_render": 1.9399,
-   "accurate_execution_render": 8.778,
-   "availability_est_render": 1.4988,
-   "epoch_total_render": 10.2769,
-   "epoch_total_cad": 15.62
+   "console_execution_render": 2.0253,
+   "accurate_execution_render": 9.1645,
+   "availability_est_render": 1.5345,
+   "epoch_total_render": 10.699,
+   "epoch_total_cad": 16.26
   },
   "drewwegh_adam5070": {
    "console_execution_render": 0.0,
    "accurate_execution_render": 0.0,
-   "availability_est_render": 1.4988,
-   "epoch_total_render": 1.4988,
-   "epoch_total_cad": 2.28
+   "availability_est_render": 1.5345,
+   "epoch_total_render": 1.5345,
+   "epoch_total_cad": 2.33
   },
   "hekmyewh_deltek": {
    "console_execution_render": 0.0234,
    "accurate_execution_render": 0.0497,
-   "availability_est_render": 1.4988,
-   "epoch_total_render": 1.5485,
-   "epoch_total_cad": 2.35
+   "availability_est_render": 1.5345,
+   "epoch_total_render": 1.5842,
+   "epoch_total_cad": 2.41
   }
  },
  "totals": {
-  "accurate_execution_render": 12.9057,
-  "availability_est_render": 5.9952,
-  "epoch_accrued_render": 18.9009,
-  "epoch_expected_close_render": 36.9057,
-  "epoch_accrued_cad": 28.73
+  "accurate_execution_render": 13.2921,
+  "availability_est_render": 6.1381,
+  "epoch_accrued_render": 19.4302,
+  "epoch_expected_close_render": 37.2921,
+  "epoch_accrued_cad": 29.53
  }
 }
