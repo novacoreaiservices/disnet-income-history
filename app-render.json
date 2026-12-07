@@ -2,45 +2,45 @@
  "epoch": 69,
  "epoch_start_utc": "2026-12-06T00:00:00Z",
  "epoch_end_utc": "2026-12-13T00:00:00Z",
- "read_at_utc": "2026-12-07T10:54:00Z",
- "sampled_utc": "2026-12-07T10:58:00Z",
+ "read_at_utc": "2026-12-07T11:54:00Z",
+ "sampled_utc": "2026-12-07T11:58:00Z",
  "render_price_cad": 1.54,
  "live": true,
  "nodes": {
   "hedmehg_megsegh": {
    "console_execution_render": 0.3933,
    "accurate_execution_render": 1.7797,
-   "availability_est_render": 1.2488,
-   "epoch_total_render": 3.0285,
-   "epoch_total_cad": 4.66
+   "availability_est_render": 1.2845,
+   "epoch_total_render": 3.0642,
+   "epoch_total_cad": 4.72
   },
   "ghelmen_sakpel": {
    "console_execution_render": 1.8196,
    "accurate_execution_render": 8.2337,
-   "availability_est_render": 1.2488,
-   "epoch_total_render": 9.4825,
-   "epoch_total_cad": 14.6
+   "availability_est_render": 1.2845,
+   "epoch_total_render": 9.5182,
+   "epoch_total_cad": 14.66
   },
   "drewwegh_adam5070": {
    "console_execution_render": 0.0,
    "accurate_execution_render": 0.0,
-   "availability_est_render": 1.2488,
-   "epoch_total_render": 1.2488,
-   "epoch_total_cad": 1.92
+   "availability_est_render": 1.2845,
+   "epoch_total_render": 1.2845,
+   "epoch_total_cad": 1.98
   },
   "hekmyewh_deltek": {
    "console_execution_render": 0.0234,
    "accurate_execution_render": 0.0497,
-   "availability_est_render": 1.2488,
-   "epoch_total_render": 1.2985,
-   "epoch_total_cad": 2.0
+   "availability_est_render": 1.2845,
+   "epoch_total_render": 1.3342,
+   "epoch_total_cad": 2.05
   }
  },
  "totals": {
   "accurate_execution_render": 10.0631,
-  "availability_est_render": 4.9952,
-  "epoch_accrued_render": 15.0583,
+  "availability_est_render": 5.1381,
+  "epoch_accrued_render": 15.2012,
   "epoch_expected_close_render": 34.0631,
-  "epoch_accrued_cad": 23.19
+  "epoch_accrued_cad": 23.41
  }
 }
