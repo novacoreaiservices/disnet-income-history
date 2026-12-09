@@ -40,7 +40,9 @@
   "accurate_execution_render": 24.6266,
   "availability_est_render": 10.669,
   "epoch_accrued_render": 35.2957,
-  "epoch_expected_close_render": 48.6266,
+  "epoch_expected_close_render": 79.3975,
+  "epoch_floor_close_render": 48.6266,
+  "epoch_projected_future_execution_render": 30.7709,
   "epoch_accrued_cad": 53.3
  }
 }
