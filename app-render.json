@@ -2,47 +2,47 @@
  "epoch": 69,
  "epoch_start_utc": "2026-12-06T00:00:00Z",
  "epoch_end_utc": "2026-12-13T00:00:00Z",
- "read_at_utc": "2026-12-11T14:55:00Z",
- "sampled_utc": "2026-12-11T14:58:00Z",
- "render_price_cad": 1.5,
+ "read_at_utc": "2026-12-11T15:56:00Z",
+ "sampled_utc": "2026-12-11T15:58:00Z",
+ "render_price_cad": 1.51,
  "live": true,
  "nodes": {
   "hedmehg_megsegh": {
    "console_execution_render": 3.2953,
    "accurate_execution_render": 14.9112,
-   "availability_est_render": 4.8202,
-   "epoch_total_render": 19.7315,
-   "epoch_total_cad": 29.6
+   "availability_est_render": 4.856,
+   "epoch_total_render": 19.7672,
+   "epoch_total_cad": 29.85
   },
   "ghelmen_sakpel": {
    "console_execution_render": 5.2996,
    "accurate_execution_render": 23.9807,
-   "availability_est_render": 4.8202,
-   "epoch_total_render": 28.8009,
-   "epoch_total_cad": 43.2
+   "availability_est_render": 4.856,
+   "epoch_total_render": 28.8366,
+   "epoch_total_cad": 43.54
   },
   "drewwegh_adam5070": {
-   "console_execution_render": 0.8279,
-   "accurate_execution_render": 2.2767,
-   "availability_est_render": 4.8202,
-   "epoch_total_render": 7.097,
-   "epoch_total_cad": 10.65
+   "console_execution_render": 0.9012,
+   "accurate_execution_render": 2.4783,
+   "availability_est_render": 4.856,
+   "epoch_total_render": 7.3343,
+   "epoch_total_cad": 11.07
   },
   "hekmyewh_deltek": {
-   "console_execution_render": 0.277,
-   "accurate_execution_render": 0.5886,
-   "availability_est_render": 4.8202,
-   "epoch_total_render": 5.4089,
-   "epoch_total_cad": 8.11
+   "console_execution_render": 0.3029,
+   "accurate_execution_render": 0.6437,
+   "availability_est_render": 4.856,
+   "epoch_total_render": 5.4996,
+   "epoch_total_cad": 8.3
   }
  },
  "totals": {
-  "accurate_execution_render": 41.7573,
-  "availability_est_render": 19.281,
-  "epoch_accrued_render": 61.0382,
-  "epoch_expected_close_render": 75.9774,
-  "epoch_floor_close_render": 65.7573,
-  "epoch_projected_future_execution_render": 10.2202,
-  "epoch_accrued_cad": 91.56
+  "accurate_execution_render": 42.0139,
+  "availability_est_render": 19.4238,
+  "epoch_accrued_render": 61.4377,
+  "epoch_expected_close_render": 75.9122,
+  "epoch_floor_close_render": 66.0139,
+  "epoch_projected_future_execution_render": 9.8983,
+  "epoch_accrued_cad": 92.77
  }
 }
