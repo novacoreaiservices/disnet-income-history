@@ -3,46 +3,46 @@
  "epoch_start_utc": "2026-12-13T00:00:00Z",
  "epoch_end_utc": "2026-12-20T00:00:00Z",
  "read_at_utc": "2026-12-13T21:59:00Z",
- "sampled_utc": "2026-12-13T22:27:00Z",
- "render_price_cad": 1.51,
+ "sampled_utc": "2026-12-13T22:30:00Z",
+ "render_price_cad": 1.52,
  "live": true,
  "nodes": {
   "hedmehg_megsegh": {
    "console_execution_render": 0.3695,
    "accurate_execution_render": 1.672,
-   "availability_est_render": 0.8018,
-   "epoch_total_render": 2.4738,
-   "epoch_total_cad": 3.74
+   "availability_est_render": 0.8036,
+   "epoch_total_render": 2.4756,
+   "epoch_total_cad": 3.76
   },
   "ghelmen_sakpel": {
    "console_execution_render": 0.7247,
    "accurate_execution_render": 3.2793,
-   "availability_est_render": 0.8018,
-   "epoch_total_render": 4.0811,
-   "epoch_total_cad": 6.16
+   "availability_est_render": 0.8036,
+   "epoch_total_render": 4.0828,
+   "epoch_total_cad": 6.21
   },
   "drewwegh_adam5070": {
    "console_execution_render": 0.6701,
    "accurate_execution_render": 1.8428,
-   "availability_est_render": 0.8018,
-   "epoch_total_render": 2.6446,
-   "epoch_total_cad": 3.99
+   "availability_est_render": 0.8036,
+   "epoch_total_render": 2.6463,
+   "epoch_total_cad": 4.02
   },
   "hekmyewh_deltek": {
    "console_execution_render": 0.6329,
    "accurate_execution_render": 1.3449,
-   "availability_est_render": 0.8018,
-   "epoch_total_render": 2.1467,
-   "epoch_total_cad": 3.24
+   "availability_est_render": 0.8036,
+   "epoch_total_render": 2.1485,
+   "epoch_total_cad": 3.27
   }
  },
  "totals": {
   "accurate_execution_render": 8.1389,
-  "availability_est_render": 3.2071,
-  "epoch_accrued_render": 11.3461,
-  "epoch_expected_close_render": 81.4982,
+  "availability_est_render": 3.2143,
+  "epoch_accrued_render": 11.3532,
+  "epoch_expected_close_render": 81.4813,
   "epoch_floor_close_render": 32.1389,
-  "epoch_projected_future_execution_render": 49.3593,
-  "epoch_accrued_cad": 17.13
+  "epoch_projected_future_execution_render": 49.3423,
+  "epoch_accrued_cad": 17.26
  }
 }
