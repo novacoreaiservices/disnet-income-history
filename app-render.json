@@ -4,7 +4,7 @@
  "epoch_end_utc": "2026-12-20T00:00:00Z",
  "read_at_utc": "2026-12-17T23:59:00Z",
  "sampled_utc": "2026-12-17T23:58:00Z",
- "render_price_cad": 1.49,
+ "render_price_cad": 1.51,
  "live": true,
  "nodes": {
   "hedmehg_megsegh": {
@@ -12,28 +12,28 @@
    "accurate_execution_render": 10.3509,
    "availability_est_render": 4.2845,
    "epoch_total_render": 14.6355,
-   "epoch_total_cad": 21.81
+   "epoch_total_cad": 22.1
   },
   "ghelmen_sakpel": {
    "console_execution_render": 2.6842,
    "accurate_execution_render": 12.146,
    "availability_est_render": 4.2845,
    "epoch_total_render": 16.4305,
-   "epoch_total_cad": 24.48
+   "epoch_total_cad": 24.81
   },
   "drewwegh_adam5070": {
    "console_execution_render": 1.4992,
    "accurate_execution_render": 4.1228,
    "availability_est_render": 4.2845,
    "epoch_total_render": 8.4073,
-   "epoch_total_cad": 12.53
+   "epoch_total_cad": 12.7
   },
   "hekmyewh_deltek": {
    "console_execution_render": 3.0474,
    "accurate_execution_render": 6.4757,
    "availability_est_render": 4.2845,
    "epoch_total_render": 10.7602,
-   "epoch_total_cad": 16.03
+   "epoch_total_cad": 16.25
   }
  },
  "totals": {
@@ -43,6 +43,6 @@
   "epoch_expected_close_render": 70.3465,
   "epoch_floor_close_render": 57.0955,
   "epoch_projected_future_execution_render": 13.2511,
-  "epoch_accrued_cad": 74.85
+  "epoch_accrued_cad": 75.85
  }
 }
