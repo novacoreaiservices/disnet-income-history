@@ -2,8 +2,8 @@
  "epoch": 71,
  "epoch_start_utc": "2026-12-20T00:00:00Z",
  "epoch_end_utc": "2026-12-27T00:00:00Z",
- "read_at_utc": "2026-12-25T17:55:00Z",
- "sampled_utc": "2026-12-25T17:59:00Z",
+ "read_at_utc": "2026-12-25T18:54:00Z",
+ "sampled_utc": "2026-12-25T18:58:00Z",
  "render_price_cad": 1.5,
  "live": true,
  "nodes": {
