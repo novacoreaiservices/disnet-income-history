@@ -2,9 +2,9 @@
  "epoch": 72,
  "epoch_start_utc": "2026-12-27T00:00:00Z",
  "epoch_end_utc": "2027-01-03T00:00:00Z",
- "read_at_utc": "2027-01-01T02:54:33Z",
- "sampled_utc": "2027-01-01T05:59:00Z",
- "render_price_cad": 1.42,
+ "read_at_utc": "2027-01-01T06:54:59Z",
+ "sampled_utc": "2027-01-01T06:59:00Z",
+ "render_price_cad": 1.43,
  "live": true,
  "nodes": {
   "hedmehg_megsegh": {
